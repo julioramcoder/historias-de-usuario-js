@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mini App - Lista de Notas</title>
+  <style>
+    body { font-family: system-ui, Arial, sans-serif; max-width: 700px; margin: 40px auto; padding: 0 16px; }
+    .fila { display: flex; gap: 8px; margin: 12px 0 16px; }
+    input { flex: 1; padding: 10px; }
+    button { padding: 10px 12px; cursor: pointer; }
+    li { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 8px 10px; border: 1px solid #ddd; border-radius: 8px; margin-bottom: 8px; }
+    .nota-texto { flex: 1; }
+  </style>
+</head>
+<body>
+  <h1>Lista de notas (DOM + Local Storage)</h1>
+  <p>Escribe una nota y presiona <b>Agregar</b>. Puedes eliminar notas y se mantendrán al recargar.</p>
+
+  <div class="fila">
+    <input id="inputNota" type="text" placeholder="Escribe tu nota..." />
+    <button id="btnAgregar" type="button">Agregar</button>
+  </div>
+
+  <ul id="listaNotas"></ul>
+
+  <script src="app.js"></script>
+</body>
+</html>
