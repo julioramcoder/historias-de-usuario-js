@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CRUD Productos</title>
+</head>
+<body>
+
+  <h1>Productos</h1>
+
+  <!-- Formulario -->
+  <form id="productForm">
+
+    <input type="hidden" id="productId" />
+
+    <label>Nombre</label>
+    <input id="nameInput" type="text" />
+
+    <label>Precio</label>
+    <input id="priceInput" type="number" />
+
+    <label>Descripción</label>
+    <textarea id="descInput"></textarea>
+
+    <button type="submit">Guardar</button>
+    <button type="button" id="promptAddBtn">Prompt</button>
+
+    <div id="messageBox"></div>
+  </form>
+
+  <!-- Botones API -->
+  <button id="syncGetBtn">GET</button>
+  <button id="syncPushBtn">POST</button>
+
+  <!-- Lista -->
+  <ul id="productList"></ul>
+
+  <script src="./app.js"></script>
+</body>
+</html>
